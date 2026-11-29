@@ -14,12 +14,12 @@ x install cosmopolitan
 
 ## Code insight
 
-Total: **3,197,224** lines of code across **10453** files in the top 5 languages.
+Total: **3,203,389** lines of code across **10469** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 1,292,612 | 325,822 | 147,003 | 5011 |
-| CHeader | 607,321 | 124,567 | 71,712 | 3201 |
+| C | 1,298,544 | 326,282 | 147,529 | 5019 |
+| CHeader | 607,505 | 124,774 | 71,761 | 3209 |
 | Python | 588,126 | 52,343 | 94,145 | 1762 |
 | Cpp | 436,499 | 17,092 | 15,283 | 253 |
 | Bitbake | 109,654 | 5,743 | 13,204 | 226 |
@@ -32,27 +32,27 @@ Total: **3,197,224** lines of code across **10453** files in the top 5 languages
 ## Release
 
 - **Latest**: `4.0.2` (2025-01-06)
-- **Last commit**: 2026-11-20
+- **Last commit**: 2026-11-28
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 21,458 · **Forks**: 788 · **Open issues**: 628 · **Contributors**: 90
+- **Stars**: 21,460 · **Forks**: 790 · **Open issues**: 628 · **Contributors**: 91
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 605 · **Open PRs**: 49 · **Closed issues**: 449 · **Open issues**: 179 · **Commits**: 2785
+- **Releases**: 64 · **Merged PRs**: 606 · **Open PRs**: 49 · **Closed issues**: 449 · **Open issues**: 179 · **Commits**: 2786
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 3 | 0 | 1 | 1 |
-| last60d | 2026-09-29 | 0 | 4 | 3 | 0 | 1 | 16 |
-| 90d | 2026-08-30 | 0 | 5 | 3 | 0 | 5 | 16 |
-| last180d | 2026-06-01 | 0 | 7 | 9 | 2 | 9 | 17 |
-| 360d | 2025-12-03 | 0 | 10 | 25 | 6 | 20 | 37 |
-| last720d | 2024-12-08 | 3 | 37 | 38 | 19 | 50 | 122 |
+| 30d | 2026-10-30 | 0 | 1 | 3 | 0 | 1 | 2 |
+| last60d | 2026-09-30 | 0 | 5 | 3 | 0 | 1 | 15 |
+| 90d | 2026-08-31 | 0 | 6 | 3 | 0 | 5 | 17 |
+| last180d | 2026-06-02 | 0 | 8 | 9 | 2 | 9 | 18 |
+| 360d | 2025-12-04 | 0 | 11 | 25 | 6 | 20 | 38 |
+| last720d | 2024-12-09 | 3 | 38 | 38 | 19 | 50 | 123 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for cosmopolitan lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:59:42Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:32:39Z._
