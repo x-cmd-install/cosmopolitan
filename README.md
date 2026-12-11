@@ -14,15 +14,15 @@ x install cosmopolitan
 
 ## Code insight
 
-Total: **3,203,389** lines of code across **10469** files in the top 5 languages.
+Total: **3,225,583** lines of code across **10522** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 1,298,544 | 326,282 | 147,529 | 5019 |
-| CHeader | 607,505 | 124,774 | 71,761 | 3209 |
-| Python | 588,126 | 52,343 | 94,145 | 1762 |
-| Cpp | 436,499 | 17,092 | 15,283 | 253 |
-| Bitbake | 109,654 | 5,743 | 13,204 | 226 |
+| C | 1,300,774 | 326,674 | 147,598 | 5023 |
+| CHeader | 625,457 | 128,526 | 73,055 | 3250 |
+| Python | 588,120 | 52,343 | 94,145 | 1760 |
+| Cpp | 437,429 | 17,261 | 15,421 | 259 |
+| Bitbake | 110,657 | 5,792 | 13,292 | 230 |
 
 ## Source
 
@@ -31,36 +31,34 @@ Total: **3,203,389** lines of code across **10469** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `4.0.2` (2025-01-06)
-- **Last commit**: 2026-11-28
-- **Assets in release**: 3
+- **Latest**: `5.0.0` (2026-12-10)
+- **Last commit**: 2026-12-11
+- **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 21,492 · **Forks**: 793 · **Open issues**: 629 · **Contributors**: 91
+- **Stars**: 21,509 · **Forks**: 793 · **Open issues**: 629 · **Contributors**: 91
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 606 · **Open PRs**: 50 · **Closed issues**: 449 · **Open issues**: 180 · **Commits**: 2786
+- **Releases**: 65 · **Merged PRs**: 606 · **Open PRs**: 50 · **Closed issues**: 450 · **Open issues**: 179 · **Commits**: 2801
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 1 | 4 | 0 | 2 | 2 |
-| last60d | 2026-10-11 | 0 | 5 | 4 | 0 | 2 | 4 |
-| 90d | 2026-09-11 | 0 | 6 | 4 | 0 | 4 | 17 |
-| last180d | 2026-06-13 | 0 | 8 | 10 | 2 | 9 | 18 |
-| 360d | 2025-12-15 | 0 | 11 | 26 | 6 | 20 | 38 |
-| last720d | 2024-12-20 | 3 | 38 | 39 | 18 | 50 | 113 |
+| 30d | 2026-11-11 | 1 | 1 | 4 | 1 | 1 | 0 |
+| last60d | 2026-10-12 | 1 | 5 | 4 | 1 | 1 | 0 |
+| 90d | 2026-09-12 | 1 | 6 | 4 | 1 | 2 | 0 |
+| last180d | 2026-06-14 | 1 | 8 | 10 | 3 | 8 | 0 |
+| 360d | 2025-12-16 | 1 | 11 | 26 | 7 | 19 | 0 |
+| last720d | 2024-12-21 | 4 | 38 | 39 | 19 | 49 | 128 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [cosmocc-4.0.2.zip](https://github.com/jart/cosmopolitan/releases/download/4.0.2/cosmocc-4.0.2.zip) | 421.3 MiB | `other` |
-| [cosmopolitan-4.0.2.tar.gz](https://github.com/jart/cosmopolitan/releases/download/4.0.2/cosmopolitan-4.0.2.tar.gz) | 42.0 MiB | `native/unknown` |
-| [cosmos-4.0.2.zip](https://github.com/jart/cosmopolitan/releases/download/4.0.2/cosmos-4.0.2.zip) | 384.1 MiB | `other` |
+| [cosmocc-5.0.0.zip](https://github.com/jart/cosmopolitan/releases/download/5.0.0/cosmocc-5.0.0.zip) | 420.4 MiB | `other` |
 
 ## Improve this data
 
@@ -71,4 +69,4 @@ Install metadata for cosmopolitan lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:14:12Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:23:24Z._
