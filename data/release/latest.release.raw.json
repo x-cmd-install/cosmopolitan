@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 443880999,
       "digest": "sha256:5b315854a1700760dbb9bd4b0278e924b55cbc368d233cce429c7e6d0ea2ca69",
-      "download_count": 1295,
+      "download_count": 1461,
       "created_at": "2026-12-14T14:19:13Z",
       "updated_at": "2026-12-14T14:22:38Z",
       "browser_download_url": "https://github.com/jart/cosmopolitan/releases/download/5.1.0/cosmocc-5.1.0.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1124439744,
       "digest": "sha256:564369cc9493e4b3317e649d8b6c00c55e4ed4e578fe635b997ea31bcffa43e4",
-      "download_count": 166,
+      "download_count": 175,
       "created_at": "2026-12-14T14:22:38Z",
       "updated_at": "2026-12-14T14:30:14Z",
       "browser_download_url": "https://github.com/jart/cosmopolitan/releases/download/5.1.0/cosmos-5.1.0.zip"
