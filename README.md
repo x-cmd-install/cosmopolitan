@@ -14,11 +14,11 @@ x install cosmopolitan
 
 ## Code insight
 
-Total: **2,230,003** lines of code across **10625** files in the top 5 languages.
+Total: **2,230,034** lines of code across **10625** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 939,447 | 286,539 | 113,156 | 4614 |
+| C | 939,478 | 286,539 | 113,156 | 4614 |
 | CHeader | 613,185 | 123,193 | 70,030 | 3085 |
 | Cpp | 437,426 | 17,245 | 15,422 | 259 |
 | AssemblyGAS | 83,671 | 5,951 | 2,939 | 2526 |
@@ -37,22 +37,22 @@ Total: **2,230,003** lines of code across **10625** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 22,052 · **Forks**: 816 · **Open issues**: 633 · **Contributors**: 91
+- **Stars**: 22,064 · **Forks**: 817 · **Open issues**: 633 · **Contributors**: 91
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 608 · **Open PRs**: 50 · **Closed issues**: 469 · **Open issues**: 164 · **Commits**: 2832
+- **Releases**: 66 · **Merged PRs**: 608 · **Open PRs**: 50 · **Closed issues**: 469 · **Open issues**: 164 · **Commits**: 2833
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 3 | 2 | 4 | 1 | 47 |
-| last60d | 2026-10-22 | 2 | 4 | 4 | 5 | 1 | 48 |
-| 90d | 2026-09-22 | 2 | 7 | 4 | 6 | 1 | 63 |
-| last180d | 2026-06-24 | 2 | 10 | 8 | 13 | 2 | 64 |
-| 360d | 2025-12-26 | 2 | 13 | 26 | 24 | 5 | 84 |
-| last720d | 2024-12-31 | 5 | 39 | 39 | 37 | 33 | 143 |
+| 30d | 2026-11-22 | 2 | 3 | 2 | 4 | 1 | 48 |
+| last60d | 2026-10-23 | 2 | 3 | 4 | 5 | 1 | 49 |
+| 90d | 2026-09-23 | 2 | 7 | 4 | 5 | 1 | 64 |
+| last180d | 2026-06-25 | 2 | 10 | 8 | 13 | 2 | 65 |
+| 360d | 2025-12-27 | 2 | 13 | 26 | 24 | 5 | 85 |
+| last720d | 2025-01-01 | 5 | 39 | 39 | 37 | 33 | 143 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for cosmopolitan lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:44:22Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:16:27Z._
