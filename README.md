@@ -37,7 +37,7 @@ Total: **2,230,034** lines of code across **10625** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 22,064 · **Forks**: 817 · **Open issues**: 633 · **Contributors**: 91
+- **Stars**: 22,081 · **Forks**: 819 · **Open issues**: 633 · **Contributors**: 91
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **2,230,034** lines of code across **10625** files in the top 5 languages
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 3 | 2 | 4 | 1 | 48 |
-| last60d | 2026-10-23 | 2 | 3 | 4 | 5 | 1 | 49 |
-| 90d | 2026-09-23 | 2 | 7 | 4 | 5 | 1 | 64 |
-| last180d | 2026-06-25 | 2 | 10 | 8 | 13 | 2 | 65 |
-| 360d | 2025-12-27 | 2 | 13 | 26 | 24 | 5 | 85 |
-| last720d | 2025-01-01 | 5 | 39 | 39 | 37 | 33 | 143 |
+| 30d | 2026-11-23 | 2 | 3 | 2 | 4 | 1 | 48 |
+| last60d | 2026-10-24 | 2 | 3 | 4 | 5 | 1 | 49 |
+| 90d | 2026-09-24 | 2 | 7 | 4 | 5 | 1 | 64 |
+| last180d | 2026-06-26 | 2 | 10 | 8 | 13 | 2 | 65 |
+| 360d | 2025-12-28 | 2 | 13 | 26 | 24 | 5 | 85 |
+| last720d | 2025-01-02 | 5 | 39 | 39 | 36 | 33 | 142 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for cosmopolitan lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:16:27Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:07:40Z._
