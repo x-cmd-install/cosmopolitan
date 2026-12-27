@@ -4,11 +4,11 @@
   binname: cosmopolitan
   visiblename: cosmopolitan
   version: "1.0"
-  origversion: 1.0-r0
+  origversion: 1.0-r1
   status: outdated
   summary: Build-once run-anywhere C library
   maintainers:
-    - sebastian@sebsite.pw
+    - fallback-mnt-alpine@repology
   licenses:
     - ISC
 - repo: alpine_edge
@@ -17,20 +17,20 @@
   binname: cosmopolitan-doc
   visiblename: cosmopolitan-doc
   version: "1.0"
-  origversion: 1.0-r0
+  origversion: 1.0-r1
   status: outdated
   summary: Build-once run-anywhere C library (documentation)
   maintainers:
-    - sebastian@sebsite.pw
+    - fallback-mnt-alpine@repology
   licenses:
     - ISC
 - repo: aur
   srcname: cosmopolitan-bin
   binname: cosmopolitan-bin
   visiblename: cosmopolitan-bin
-  version: 4.0.2
-  origversion: 4.0.2-1
-  status: newest
+  version: 5.0.0
+  origversion: 5.0.0-1
+  status: outdated
   summary: Build-once run-anywhere c library.
   maintainers:
     - maintuner@aur
@@ -96,12 +96,24 @@
     - tomberek@gmail.com
   licenses:
     - ISC
+- repo: nix_stable_26_11
+  srcname: cosmopolitan
+  visiblename: cosmopolitan
+  version: 4.0.2
+  origversion: null
+  status: outdated
+  summary: Your build-once run-anywhere c library
+  maintainers:
+    - julie+nixpkgs@bbjubjub.fr
+    - tomberek@gmail.com
+  licenses:
+    - ISC
 - repo: nix_unstable
   srcname: cosmopolitan
   visiblename: cosmopolitan
   version: 4.0.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Your build-once run-anywhere c library
   maintainers:
     - julie+nixpkgs@bbjubjub.fr
@@ -112,8 +124,20 @@
   subrepo: main
   binname: cosmopolitan
   visiblename: cosmopolitan
-  version: 4.0.2
+  version: 5.1.0
   origversion: null
   status: newest
+  licenses:
+    - ISC
+- repo: vaur
+  srcname: cosmopolitan-bin
+  binname: cosmopolitan-bin
+  visiblename: cosmopolitan-bin
+  version: 5.0.0
+  origversion: 5.0.0-1
+  status: outdated
+  summary: Build-once run-anywhere c library.
+  maintainers:
+    - maintuner@aur
   licenses:
     - ISC
