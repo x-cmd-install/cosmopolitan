@@ -37,22 +37,22 @@ Total: **2,230,322** lines of code across **10627** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 22,114 · **Forks**: 822 · **Open issues**: 640 · **Contributors**: 92
+- **Stars**: 22,127 · **Forks**: 822 · **Open issues**: 640 · **Contributors**: 92
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 610 · **Open PRs**: 51 · **Closed issues**: 472 · **Open issues**: 168 · **Commits**: 2842
+- **Releases**: 66 · **Merged PRs**: 610 · **Open PRs**: 52 · **Closed issues**: 472 · **Open issues**: 168 · **Commits**: 2842
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 5 | 3 | 7 | 5 | 56 |
-| last60d | 2026-10-28 | 2 | 5 | 5 | 8 | 5 | 58 |
-| 90d | 2026-09-28 | 2 | 9 | 5 | 8 | 5 | 73 |
-| last180d | 2026-06-30 | 2 | 12 | 9 | 16 | 6 | 74 |
-| 360d | 2026-01-01 | 2 | 15 | 27 | 27 | 8 | 94 |
-| last720d | 2025-01-06 | 3 | 38 | 40 | 37 | 37 | 129 |
+| 30d | 2026-11-28 | 2 | 4 | 4 | 7 | 5 | 56 |
+| last60d | 2026-10-29 | 2 | 5 | 6 | 8 | 5 | 58 |
+| 90d | 2026-09-29 | 2 | 9 | 6 | 8 | 5 | 73 |
+| last180d | 2026-07-01 | 2 | 12 | 10 | 16 | 6 | 74 |
+| 360d | 2026-01-02 | 2 | 15 | 28 | 27 | 8 | 94 |
+| last720d | 2025-01-07 | 2 | 38 | 41 | 37 | 37 | 124 |
 
 ## Release assets
 
@@ -60,15 +60,6 @@ Total: **2,230,322** lines of code across **10627** files in the top 5 languages
 |-------|-----:|--------|
 | [cosmocc-5.1.0.zip](https://github.com/jart/cosmopolitan/releases/download/5.1.0/cosmocc-5.1.0.zip) | 423.3 MiB | `other` |
 | [cosmos-5.1.0.zip](https://github.com/jart/cosmopolitan/releases/download/5.1.0/cosmos-5.1.0.zip) | 1.0 GiB | `other` |
-
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/cosmopolitan). **1** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `4.0.2` | ⚠️ outdated |
-| Alpine edge | `1.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -79,4 +70,4 @@ Install metadata for cosmopolitan lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:49:27Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:41:32Z._
