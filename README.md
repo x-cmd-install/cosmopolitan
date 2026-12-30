@@ -37,7 +37,7 @@ Total: **2,230,463** lines of code across **10629** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 22,130 · **Forks**: 822 · **Open issues**: 640 · **Contributors**: 91
+- **Stars**: 22,136 · **Forks**: 821 · **Open issues**: 640 · **Contributors**: 91
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **2,230,463** lines of code across **10629** files in the top 5 languages
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 4 | 4 | 7 | 5 | 58 |
-| last60d | 2026-10-30 | 2 | 5 | 6 | 8 | 5 | 60 |
-| 90d | 2026-09-30 | 2 | 9 | 6 | 8 | 5 | 75 |
-| last180d | 2026-07-02 | 2 | 12 | 10 | 16 | 6 | 76 |
-| 360d | 2026-01-03 | 2 | 15 | 28 | 27 | 8 | 96 |
-| last720d | 2025-01-08 | 2 | 40 | 39 | 37 | 37 | 126 |
+| 30d | 2026-11-30 | 2 | 4 | 4 | 7 | 5 | 58 |
+| last60d | 2026-10-31 | 2 | 5 | 6 | 8 | 5 | 60 |
+| 90d | 2026-10-01 | 2 | 9 | 6 | 8 | 5 | 75 |
+| last180d | 2026-07-03 | 2 | 12 | 10 | 16 | 6 | 76 |
+| 360d | 2026-01-04 | 2 | 15 | 28 | 27 | 8 | 96 |
+| last720d | 2025-01-09 | 2 | 40 | 39 | 37 | 37 | 126 |
 
 ## Release assets
 
@@ -60,15 +60,6 @@ Total: **2,230,463** lines of code across **10629** files in the top 5 languages
 |-------|-----:|--------|
 | [cosmocc-5.1.0.zip](https://github.com/jart/cosmopolitan/releases/download/5.1.0/cosmocc-5.1.0.zip) | 423.3 MiB | `other` |
 | [cosmos-5.1.0.zip](https://github.com/jart/cosmopolitan/releases/download/5.1.0/cosmos-5.1.0.zip) | 1.0 GiB | `other` |
-
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/cosmopolitan). **1** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `4.0.2` | ⚠️ outdated |
-| Alpine edge | `1.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -79,4 +70,4 @@ Install metadata for cosmopolitan lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:12:24Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:34:12Z._
