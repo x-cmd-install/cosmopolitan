@@ -1,0 +1,238 @@
+about:
+  description: "build-once run-anywhere c library"
+  license: ISC
+  homepage: 
+  head: 63bad3b
+  archived: false
+  latestVersion: "5.1.0"
+  latestRelease: "5.1.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T06:23:21Z
+timeline:
+  created: 2020-06-15
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-14
+  lastRelease: 2026-12-14
+  lastPrerelease: 
+popularity:
+  star: 22149
+  watcher: 183
+  fork: 823
+  release: 66
+  contributor: 92
+  pullRequest: 780
+  issue: 645
+language:
+  C: 16712640
+  C++: 6430025
+  Assembly: 1183175
+  Lua: 1000975
+  Shell: 331367
+  Makefile: 311444
+  Emacs Lisp: 91588
+  Common Lisp: 60470
+  Linker Script: 45099
+  Python: 31253
+  NewLisp: 8205
+  sed: 4222
+  HTML: 1333
+  CSS: 426
+totalBytes: 26212222
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 2
+    mergedPR: 6
+    openPR: 4
+    closedIssue: 8
+    openIssue: 9
+    commit: 64
+  last60d:
+    since: 2026-11-03
+    release: 2
+    mergedPR: 7
+    openPR: 6
+    closedIssue: 9
+    openIssue: 9
+    commit: 66
+  last90d:
+    since: 2026-10-04
+    release: 2
+    mergedPR: 11
+    openPR: 6
+    closedIssue: 9
+    openIssue: 9
+    commit: 81
+  last180d:
+    since: 2026-07-06
+    release: 2
+    mergedPR: 14
+    openPR: 10
+    closedIssue: 17
+    openIssue: 10
+    commit: 82
+  last360d:
+    since: 2026-01-07
+    release: 2
+    mergedPR: 18
+    openPR: 27
+    closedIssue: 28
+    openIssue: 12
+    commit: 102
+  last720d:
+    since: 2025-01-12
+    release: 2
+    mergedPR: 43
+    openPR: 38
+    closedIssue: 38
+    openIssue: 41
+    commit: 132
+total:
+  release: 66
+  mergedPR: 615
+  openPR: 49
+  closedIssue: 473
+  openIssue: 172
+  commit: 2850
+---
+path: /home/runner/.x-repo/github.com/jart/cosmopolitan
+collectedAt: 2027-01-02T06:23:47Z
+loc:
+  C:
+    code: 939815
+    comments: 286613
+    blanks: 113188
+    files: 4618
+  CHeader:
+    code: 614753
+    comments: 123451
+    blanks: 70255
+    files: 3088
+  Cpp:
+    code: 439087
+    comments: 17736
+    blanks: 15598
+    files: 264
+  AssemblyGAS:
+    code: 83920
+    comments: 6057
+    blanks: 2971
+    files: 2526
+  Bitbake:
+    code: 82014
+    comments: 3675
+    blanks: 7722
+    files: 141
+  Lua:
+    code: 23009
+    comments: 8736
+    blanks: 4210
+    files: 90
+  Makefile:
+    code: 16348
+    comments: 1449
+    blanks: 2601
+    files: 167
+  Autoconf:
+    code: 10973
+    comments: 699
+    blanks: 547
+    files: 3
+  CppHeader:
+    code: 10889
+    comments: 1202
+    blanks: 1158
+    files: 14
+  Sh:
+    code: 6138
+    comments: 1143
+    blanks: 489
+    files: 73
+  Elisp:
+    code: 2481
+    comments: 549
+    blanks: 297
+    files: 14
+  Lisp:
+    code: 1687
+    comments: 189
+    blanks: 235
+    files: 11
+  Python:
+    code: 1287
+    comments: 63
+    blanks: 103
+    files: 10
+  LinkerScript:
+    code: 815
+    comments: 252
+    blanks: 146
+    files: 4
+  Happy:
+    code: 433
+    comments: 0
+    blanks: 59
+    files: 1
+  ModuleDef:
+    code: 92
+    comments: 0
+    blanks: 3
+    files: 1
+  Perl:
+    code: 68
+    comments: 39
+    blanks: 11
+    files: 2
+  Html:
+    code: 36
+    comments: 0
+    blanks: 4
+    files: 2
+  Css:
+    code: 35
+    comments: 0
+    blanks: 8
+    files: 1
+  AWK:
+    code: 22
+    comments: 5
+    blanks: 6
+    files: 1
+  Bash:
+    code: 16
+    comments: 2
+    blanks: 3
+    files: 2
+  Sql:
+    code: 7
+    comments: 0
+    blanks: 1
+    files: 1
+  Xml:
+    code: 7
+    comments: 1
+    blanks: 2
+    files: 1
+  JavaScript:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 7590
+    blanks: 759
+    files: 19
+  Text:
+    code: 0
+    comments: 66765
+    blanks: 5582
+    files: 54
+total:
+  code: 2234174
+  comments: 526259
+  blanks: 225981
+  files: 11109
+---
+
+---
